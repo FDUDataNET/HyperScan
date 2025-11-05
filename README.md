@@ -6,10 +6,6 @@
 
 ## About
 Source code of the paper: [Higher-Order Information Matters: A Representation Learning Approach for Social Bot Detection](https://mgao97.github.io/data/HyperScan_CIKM_pub.pdf)
-## Requirements
-```bash
-pip install -r requirements.txt
-```
 
 ## Usage
 ### Installation
@@ -21,7 +17,7 @@ cd HyperScan/MGTAB
 #### Install Packages
 For pip users, please type the command `pip install -r requirements.txt`.
 #### Dataset
-We take the MGTAB dataset for an example. Please replace the corresponding data path for other social bot datasets.
+We take the MGTAB dataset as an example. Please replace the corresponding data path for other social bot datasets.
 #### Running
   `python train.py`
 
