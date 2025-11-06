@@ -38,7 +38,7 @@ spacy-loggers
 spacy-transformers
 tensorboardX
 tokenizers
-torch==1.9.1
+torch==2.8.0
 torch-cluster
 torch-geometric
 torch-scatter
