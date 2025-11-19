@@ -28,6 +28,7 @@ If you find this repo useful and would like to cite it, citing our paper as the 
   title={Higher-Order Information Matters: A Representation Learning Approach for Social Bot Detection},
   author={Gao, Min and Duan, Qiang and Liu, Boen and Xiao, Yu and Wang, Xin and Chen, Yang},
   booktitle={Proceedings of the 34th ACM International Conference on Information and Knowledge Management (CIKM’25)},
-  year={2025}
+  year={2025},
+  pages = {675–685}
 }
 ```
